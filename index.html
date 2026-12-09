@@ -5,41 +5,113 @@
 <!-- viewport line makes the site fit phone screens -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Home | Shrilakshmi G Madival</title>
+<meta name="description" content="Portfolio of Shrilakshmi Gajanan Madival, 3rd year Computer Science Engineering student.">
+<meta name="theme-color" content="#5b3fd9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-<nav>
-  <b>Shrilakshmi</b>
-  <button id="menuBtn">&#9776;</button>
-  <ul id="menu">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="resume.html">Resume</a></li>
-    <li><a href="biodata.html">Bio-data</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><button id="modeBtn">&#127763;</button></li>
-  </ul>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<nav aria-label="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><button id="modeBtn" aria-label="Switch dark mode">&#127769;</button></li>
+    </ul>
+  </div>
 </nav>
-<div class="wrap">
-<div class="card hero fade">
-  <img src="images/photo.jpg" alt="Shrilakshmi">
-  <h1>Shrilakshmi Gajanan Madival</h1>
-  <h3>I am a <span id="typed"></span>|</h3>
-  <a class="btn" href="resume.html">View Resume</a>
-  <a class="btn" href="biodata.html">Bio-data</a>
-</div>
-<div class="card fade">
-  <h2>About Me</h2>
-  <p>I am a 3rd year Computer Science Engineering student at Canara Engineering College, Mangalore. I did a Python Developer internship. I like web development, Python and AI/ML. I love dancing.</p>
-</div>
-<div class="card fade">
-  <h2>Find Me</h2>
-  <p>Email: <a href="mailto:surekhagajananna@gmail.com">surekhagajananna@gmail.com</a></p>
-  <a class="btn" href="https://github.com/Shrilakshmi-123" target="_blank">GitHub</a>
-  <a class="btn" href="https://www.linkedin.com/in/shrilakshmi-g-madival-73bb15365" target="_blank">LinkedIn</a>
-</div>
-</div>
-<button class="btn" id="topBtn">&uarr;</button>
-<footer>&copy; <span id="year"></span> Shrilakshmi Gajanan Madival</footer>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hello">&#128075; Hello, I am</span>
+      <h1>Shrilakshmi <span class="first">Gajanan Madival</span></h1>
+      <p class="role">I am a <span id="typed"></span><span class="cursor">|</span></p>
+      <p class="lead">3rd year Computer Science Engineering student at Canara Engineering College, Mangalore.</p>
+      <div class="btn-row">
+        <a class="btn" href="resume.html">View Resume</a>
+        <a class="btn ghost" href="biodata.html">Bio-data</a>
+        <a class="btn ghost" href="projects.html">Projects</a>
+      </div>
+    </div>
+    <div class="photo-wrap">
+      <img src="images/photo.jpg" alt="Shrilakshmi Gajanan Madival">
+      <div class="avatar" aria-hidden="true">SM</div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="facts fade">
+      <div class="fact"><b>3rd Year</b><span>B.E. Computer Science</span></div>
+      <div class="fact"><b>8.32</b><span>CGPA</span></div>
+      <div class="fact"><b>Python</b><span>Developer internship</span></div>
+      <div class="fact"><b>AI / ML</b><span>Interest area</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="card fade">
+      <div class="section-title"><span class="ico">&#128100;</span><h2>About Me</h2></div>
+      <p style="margin:0">I am a 3rd year Computer Science Engineering student at Canara Engineering College, Mangalore. I did a Python Developer internship. I like web development, Python and AI/ML. I love dancing.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-title fade"><span class="ico">&#129517;</span><h2>Explore my website</h2></div>
+    <div class="link-grid">
+      <a class="card lift link-card fade" href="resume.html"><div class="ico">&#128196;</div><h3>Resume</h3><p>Objective, education, internship and skills.</p><span class="go">Open resume &rarr;</span></a>
+      <a class="card lift link-card fade" href="biodata.html"><div class="ico">&#129534;</div><h3>Bio-data</h3><p>Personal details in one place.</p><span class="go">Open bio-data &rarr;</span></a>
+      <a class="card lift link-card fade" href="projects.html"><div class="ico">&#128187;</div><h3>Projects</h3><p>My projects and certificates.</p><span class="go">Open projects &rarr;</span></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="card fade">
+      <div class="section-title"><span class="ico">&#128236;</span><h2>Find Me</h2></div>
+      <p>Email: <a href="mailto:surekhagajananna@gmail.com">surekhagajananna@gmail.com</a></p>
+      <div class="btn-row">
+        <a class="btn" href="https://github.com/Shrilakshmi-123" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/shrilakshmi-g-madival-73bb15365" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<button class="btn" id="topBtn" aria-label="Back to top">&uarr;</button>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi G Madival</a>
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://github.com/Shrilakshmi-123" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/shrilakshmi-g-madival-73bb15365" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="copy">&copy; <span id="year"></span> Shrilakshmi Gajanan Madival. B.E. Computer Science, Canara Engineering College, Mangalore.</p>
+  </div>
+</footer>
 <!-- jQuery library first, then our own script -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="js/script.js"></script>

@@ -5,46 +5,125 @@
 <!-- viewport line makes the site fit phone screens -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resume | Shrilakshmi G Madival</title>
+<meta name="description" content="Resume of Shrilakshmi Gajanan Madival: objective, education, internship, skills and projects.">
+<meta name="theme-color" content="#5b3fd9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-<nav>
-  <b>Shrilakshmi</b>
-  <button id="menuBtn">&#9776;</button>
-  <ul id="menu">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="resume.html">Resume</a></li>
-    <li><a href="biodata.html">Bio-data</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><button id="modeBtn">&#127763;</button></li>
-  </ul>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<nav aria-label="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><button id="modeBtn" aria-label="Switch dark mode">&#127769;</button></li>
+    </ul>
+  </div>
 </nav>
+<main id="main">
+
+<div class="wrap page-head">
+  <div class="resume-head">
+    <div>
+      <h1>Shrilakshmi Gajanan Madival</h1>
+      <ul class="contact">
+        <li><b>Email:</b> surekhagajananna@gmail.com</li>
+        <li><b>Phone:</b> <span class="ph">XXXX</span></li>
+        <li><b>GitHub:</b> <a href="https://github.com/Shrilakshmi-123" target="_blank" rel="noopener">github.com/Shrilakshmi-123</a></li>
+      </ul>
+    </div>
+    <button class="btn" onclick="window.print()">&#128424; Print / Save as PDF</button> <!-- opens print window -->
+  </div>
+</div>
+
 <div class="wrap">
-<div class="card fade">
-  <h1>Shrilakshmi Gajanan Madival</h1>
-  <p>Email: surekhagajananna@gmail.com | Phone: XXXX</p>
-  <p>GitHub: github.com/Shrilakshmi-123</p>
-  <button class="btn" onclick="window.print()">Print / Save as PDF</button> <!-- opens print window -->
+  <section style="padding-top:20px">
+    <div class="card fade">
+      <div class="section-title"><span class="ico">&#127919;</span><h2>Objective</h2></div>
+      <p style="margin:0">To learn and work in web development and AI/ML, and to grow as a good software developer.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="card fade">
+      <div class="section-title"><span class="ico">&#127891;</span><h2>Education</h2></div>
+      <div class="timeline">
+        <div class="t-item">
+          <h3>B.E. Computer Science (2028)</h3>
+          <p class="where">Canara Engineering College, Mangalore</p>
+          <span class="badge green">CGPA 8.32</span>
+        </div>
+        <div class="t-item">
+          <h3>12th (PU)</h3>
+          <p class="where">MES PU College, Sirsi</p>
+          <span class="badge"><span class="ph">XXXX</span>%</span>
+        </div>
+        <div class="t-item">
+          <h3>10th</h3>
+          <p class="where">Prashanti English Medium School, Siddapur</p>
+          <span class="badge"><span class="ph">XXXX</span>%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="two-col">
+      <div class="card fade">
+        <div class="section-title"><span class="ico">&#128188;</span><h2>Internship</h2></div>
+        <div class="timeline">
+          <div class="t-item">
+            <h3>Python Developer Intern</h3>
+            <p class="where"><span class="ph">XXXX</span> (company name, months)</p>
+          </div>
+        </div>
+      </div>
+      <div class="card fade">
+        <div class="section-title"><span class="ico">&#128736;&#65039;</span><h2>Skills</h2></div>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span>
+          <span class="tag">JavaScript</span><span class="tag">Git</span><span class="tag">GitHub</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="card fade">
+      <div class="section-title"><span class="ico">&#128187;</span><h2>Projects</h2></div>
+      <div class="mini-proj"><b>AI Travel Assistant:</b> plans a trip and gives live travel help.</div>
+      <div class="mini-proj"><b>Prompt Compression:</b> makes AI prompts shorter using a neural network (in progress).</div>
+      <p style="margin:18px 0 0"><a class="btn ghost" href="projects.html">See all projects</a></p>
+    </div>
+  </section>
 </div>
-<div class="card fade"><h2>Objective</h2>
-  <p>To learn and work in web development and AI/ML, and to grow as a good software developer.</p></div>
-<div class="card fade"><h2>Education</h2>
-<table>
-  <tr><td>B.E. Computer Science (2028)</td><td>Canara Engineering College, Mangalore - CGPA 8.32</td></tr>
-  <tr><td>12th (PU)</td><td>MES PU College, Sirsi - XXXX%</td></tr>
-  <tr><td>10th</td><td>Prashanti English Medium School, Siddapur - XXXX%</td></tr>
-</table></div>
-<div class="card fade"><h2>Internship</h2>
-  <p>Python Developer Intern - XXXX (company name, months)</p></div>
-<div class="card fade"><h2>Skills</h2>
-  <span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span>
-  <span class="tag">JavaScript</span><span class="tag">Git</span><span class="tag">GitHub</span></div>
-<div class="card fade"><h2>Projects</h2>
-  <p><b>AI Travel Assistant:</b> plans a trip and gives live travel help.</p>
-  <p><b>Prompt Compression:</b> makes AI prompts shorter using a neural network (in progress).</p></div>
-</div>
-<button class="btn" id="topBtn">&uarr;</button>
-<footer>&copy; <span id="year"></span> Shrilakshmi Gajanan Madival</footer>
+</main>
+<button class="btn" id="topBtn" aria-label="Back to top">&uarr;</button>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi G Madival</a>
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://github.com/Shrilakshmi-123" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/shrilakshmi-g-madival-73bb15365" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="copy">&copy; <span id="year"></span> Shrilakshmi Gajanan Madival. B.E. Computer Science, Canara Engineering College, Mangalore.</p>
+  </div>
+</footer>
 <!-- jQuery library first, then our own script -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="js/script.js"></script>

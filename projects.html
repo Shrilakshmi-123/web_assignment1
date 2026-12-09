@@ -5,34 +5,93 @@
 <!-- viewport line makes the site fit phone screens -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Projects | Shrilakshmi G Madival</title>
+<meta name="description" content="Projects and certificates of Shrilakshmi Gajanan Madival.">
+<meta name="theme-color" content="#5b3fd9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-<nav>
-  <b>Shrilakshmi</b>
-  <button id="menuBtn">&#9776;</button>
-  <ul id="menu">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="resume.html">Resume</a></li>
-    <li><a href="biodata.html">Bio-data</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><button id="modeBtn">&#127763;</button></li>
-  </ul>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<nav aria-label="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><button id="modeBtn" aria-label="Switch dark mode">&#127769;</button></li>
+    </ul>
+  </div>
 </nav>
-<div class="wrap">
-<div class="card fade"><h2>AI-Powered Personalized Travel Assistant</h2>
-  <p>A smart app that helps plan a trip and gives real-time travel guidance. (Completed)</p></div>
-<div class="card fade"><h2>Prompt Compression for LLMs</h2>
-  <p>Makes prompts shorter so fewer tokens are used. Uses a neural network. (In progress)</p></div>
-<div class="card fade"><h2>Certificates</h2>
-  <!-- To add a certificate: put the image in images/ and copy one <img> line -->
-  <div class="grid">
-    <img src="images/cert1.jpg" alt="Certificate 1">
-    <img src="images/cert2.jpg" alt="Certificate 2">
-  </div></div>
+<main id="main">
+
+<div class="wrap page-head">
+  <h1>Projects</h1>
+  <p>Things I have built and learned, with my certificates.</p>
 </div>
-<button class="btn" id="topBtn">&uarr;</button>
-<footer>&copy; <span id="year"></span> Shrilakshmi Gajanan Madival</footer>
+<div class="wrap">
+  <section style="padding-top:20px">
+    <div class="proj-grid">
+      <article class="card lift proj fade">
+        <div class="proj-clip"><div class="proj-top" aria-hidden="true">&#9992;&#65039;</div></div>
+        <div class="proj-body">
+          <span class="badge green">Completed</span>
+          <h3 style="margin-top:10px">AI-Powered Personalized Travel Assistant</h3>
+          <p>A smart app that helps plan a trip and gives real-time travel guidance.</p>
+        </div>
+      </article>
+      <article class="card lift proj fade">
+        <div class="proj-clip"><div class="proj-top" aria-hidden="true">&#129504;</div></div>
+        <div class="proj-body">
+          <span class="badge amber">In progress</span>
+          <h3 style="margin-top:10px">Prompt Compression for LLMs</h3>
+          <p>Makes prompts shorter so fewer tokens are used. Uses a neural network.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="section-title fade"><span class="ico">&#127942;</span><h2>Certificates</h2></div>
+    <!-- To add a certificate: put the image in images/ and copy one <figure> block -->
+    <div class="cert-grid">
+      <figure class="cert fade">
+        <img src="images/cert1.jpg" alt="Certificate 1">
+        <div class="missing">Certificate image not found.<br>Add images/cert1.jpg</div>
+        <figcaption>Certificate 1</figcaption>
+      </figure>
+      <figure class="cert fade">
+        <img src="images/cert2.jpg" alt="Certificate 2">
+        <div class="missing">Certificate image not found.<br>Add images/cert2.jpg</div>
+        <figcaption>Certificate 2</figcaption>
+      </figure>
+    </div>
+  </section>
+</div>
+</main>
+<button class="btn" id="topBtn" aria-label="Back to top">&uarr;</button>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi G Madival</a>
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://github.com/Shrilakshmi-123" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/shrilakshmi-g-madival-73bb15365" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="copy">&copy; <span id="year"></span> Shrilakshmi Gajanan Madival. B.E. Computer Science, Canara Engineering College, Mangalore.</p>
+  </div>
+</footer>
 <!-- jQuery library first, then our own script -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="js/script.js"></script>

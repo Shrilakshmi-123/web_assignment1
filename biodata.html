@@ -5,40 +5,79 @@
 <!-- viewport line makes the site fit phone screens -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bio-data | Shrilakshmi G Madival</title>
+<meta name="description" content="Bio-data of Shrilakshmi Gajanan Madival.">
+<meta name="theme-color" content="#5b3fd9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
-<nav>
-  <b>Shrilakshmi</b>
-  <button id="menuBtn">&#9776;</button>
-  <ul id="menu">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="resume.html">Resume</a></li>
-    <li><a href="biodata.html">Bio-data</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><button id="modeBtn">&#127763;</button></li>
-  </ul>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress"></div>
+<nav aria-label="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi</a>
+    <button id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="biodata.html">Bio-data</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><button id="modeBtn" aria-label="Switch dark mode">&#127769;</button></li>
+    </ul>
+  </div>
 </nav>
-<div class="wrap">
-<div class="card fade"><h2>Bio-data</h2>
-<table>
-  <tr><td>Name</td><td>Shrilakshmi Gajanan Madival</td></tr>
-  <tr><td>Father's Name</td><td>XXXX</td></tr>
-  <tr><td>Mother's Name</td><td>XXXX</td></tr>
-  <tr><td>Date of Birth</td><td>XXXX</td></tr>
-  <tr><td>Gender</td><td>Female</td></tr>
-  <tr><td>Nationality</td><td>Indian</td></tr>
-  <tr><td>Address</td><td>XXXX</td></tr>
-  <tr><td>Phone</td><td>XXXX</td></tr>
-  <tr><td>Email</td><td>surekhagajananna@gmail.com</td></tr>
-  <tr><td>Languages Known</td><td>XXXX</td></tr>
-  <tr><td>Hobbies</td><td>Dancing, XXXX</td></tr>
-  <tr><td>Course</td><td>B.E. CSE, Canara Engineering College (CGPA 8.32)</td></tr>
-</table>
-<button class="btn" onclick="window.print()">Print</button></div>
+<main id="main">
+
+<div class="wrap page-head">
+  <h1>Bio-data</h1>
+  <p>Personal details of Shrilakshmi Gajanan Madival.</p>
 </div>
-<button class="btn" id="topBtn">&uarr;</button>
-<footer>&copy; <span id="year"></span> Shrilakshmi Gajanan Madival</footer>
+<div class="wrap">
+  <section style="padding-top:20px">
+  <div class="card fade">
+    <div class="bio-top">
+      <div class="mono">SM</div>
+      <div><h2>Shrilakshmi Gajanan Madival</h2><p>B.E. CSE, Canara Engineering College (CGPA 8.32)</p></div>
+    </div>
+    <dl class="bio-grid" style="margin:0">
+      <div class="bio-item"><dt>Name</dt><dd>Shrilakshmi Gajanan Madival</dd></div>
+      <div class="bio-item"><dt>Father's Name</dt><dd><span class="ph">XXXX</span></dd></div>
+      <div class="bio-item"><dt>Mother's Name</dt><dd><span class="ph">XXXX</span></dd></div>
+      <div class="bio-item"><dt>Date of Birth</dt><dd><span class="ph">XXXX</span></dd></div>
+      <div class="bio-item"><dt>Gender</dt><dd>Female</dd></div>
+      <div class="bio-item"><dt>Nationality</dt><dd>Indian</dd></div>
+      <div class="bio-item"><dt>Phone</dt><dd><span class="ph">XXXX</span></dd></div>
+      <div class="bio-item"><dt>Email</dt><dd><a href="mailto:surekhagajananna@gmail.com">surekhagajananna@gmail.com</a></dd></div>
+      <div class="bio-item"><dt>Languages Known</dt><dd><span class="ph">XXXX</span></dd></div>
+      <div class="bio-item"><dt>Hobbies</dt><dd>Dancing, <span class="ph">XXXX</span></dd></div>
+      <div class="bio-item wide"><dt>Address</dt><dd><span class="ph">XXXX</span></dd></div>
+      <div class="bio-item wide"><dt>Course</dt><dd>B.E. CSE, Canara Engineering College (CGPA 8.32)</dd></div>
+    </dl>
+    <div class="btn-row" style="margin-top:26px"><button class="btn" onclick="window.print()">&#128424; Print</button><a class="btn ghost" href="resume.html">View Resume</a></div>
+  </div>
+  </section>
+</div>
+</main>
+<button class="btn" id="topBtn" aria-label="Back to top">&uarr;</button>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <a class="brand" href="index.html"><span class="logo">SM</span>Shrilakshmi G Madival</a>
+      <ul class="foot-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="https://github.com/Shrilakshmi-123" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/shrilakshmi-g-madival-73bb15365" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+    <p class="copy">&copy; <span id="year"></span> Shrilakshmi Gajanan Madival. B.E. Computer Science, Canara Engineering College, Mangalore.</p>
+  </div>
+</footer>
 <!-- jQuery library first, then our own script -->
 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 <script src="js/script.js"></script>
