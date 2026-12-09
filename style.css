@@ -1,0 +1,31 @@
+/* Colours in one place (CSS variables) - change here to change whole site */
+:root{--main:#5b3fd9;--bg:#f5f3ff;--card:#fff;--text:#222}
+body.dark{--bg:#14121f;--card:#1f1b33;--text:#eee} /* dark mode colours */
+*{box-sizing:border-box;margin:0}
+body{font-family:Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+/* Top menu bar */
+nav{background:var(--main);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 20px;position:sticky;top:0;z-index:5}
+nav b,nav a{color:#fff;text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;padding:0}
+nav a.active{border-bottom:2px solid #fff} /* current page underline */
+#menuBtn,#modeBtn{background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
+#menuBtn{display:none}
+.wrap{max-width:900px;margin:auto;padding:25px 15px}
+.card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 3px 12px #0002;margin-bottom:20px}
+h2{color:var(--main);margin-bottom:8px}
+.hero{text-align:center}
+.hero img{width:160px;height:160px;border-radius:50%;object-fit:cover;border:4px solid var(--main)}
+.btn{display:inline-block;background:var(--main);color:#fff;padding:8px 18px;border-radius:20px;text-decoration:none;border:0;cursor:pointer;margin:5px}
+.tag{display:inline-block;background:var(--main);color:#fff;padding:3px 12px;border-radius:15px;margin:3px}
+table{width:100%;border-collapse:collapse}
+td{padding:8px;border-bottom:1px solid #8884}
+td:first-child{font-weight:bold;width:40%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px}
+.grid img{width:100%;border-radius:8px}
+.fade{opacity:0;transform:translateY(20px);transition:.6s} /* hidden at start */
+.fade.show{opacity:1;transform:none} /* jQuery adds 'show' on scroll */
+#topBtn{position:fixed;right:15px;bottom:15px;display:none}
+footer{text-align:center;padding:15px}
+/* Phone view: menu becomes a drop-down */
+@media(max-width:650px){#menuBtn{display:block}nav ul{display:none;flex-direction:column;width:100%}nav ul.open{display:flex}}
+@media print{nav,.btn,#topBtn,footer{display:none}} /* clean print of resume */
